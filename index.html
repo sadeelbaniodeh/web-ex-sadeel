@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Four Seasons</title>
+
+   
+    <link href="bootstrap.css" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #eee;
+            font-family: Arial, sans-serif;
+        }
+
+        .main-box {
+            background: #a52a2a;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px auto;
+            max-width: 1200px;
+        }
+
+        .title {
+            text-align: center;
+            background: gray;
+            padding: 10px;
+            border-radius: 10px;
+            font-family: cursive;
+            margin-bottom: 15px;
+        }
+
+        
+        .carousel img {
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        
+        .cards-section {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .card-box {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .card-box img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .card-box h3 {
+            margin-top: 10px;
+        }
+
+       
+        .seasons-footer {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            padding: 20px;
+        }
+
+        .seasons-footer h4 {
+            font-style: italic;
+        }
+
+        
+        @media (max-width: 900px) {
+            .cards-section {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .cards-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-box">
+
+    <h1 class="title">Four Seasons</h1>
+
+    <!-- ===== Carousel (Bootstrap) ===== -->
+    <div id="seasonCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="imgs/img33.jpg" class="d-block w-100">
+            </div>
+
+            <div class="carousel-item">
+                <img src="imgs/img44.jpeg" class="d-block w-100">
+            </div>
+
+            <div class="carousel-item">
+                <img src="imgs/img1.jpeg" class="d-block w-100">
+            </div>
+            <div class="carousel-item">
+                <img src="imgs/img66.png" class="d-block w-100">
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===== Cards ===== -->
+    <section class="cards-section">
+
+        <div class="card-box">
+            <img src="imgs/img33.jpg">
+            <h3>Spring</h3>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+
+        <div class="card-box">
+            <img src="imgs/img44.jpeg">
+            <h3>Summer</h3>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+
+        <div class="card-box">
+            <img src="imgs/img66.png">
+            <h3>Fall</h3>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+
+        <div class="card-box">
+            <img src="imgs/img1.jpeg">
+            <h3>Winter</h3>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+
+    </section>
+
+   
+    <div class="seasons-footer">
+        <div>
+            <h4>Warm Seasons</h4>
+            <ul>
+                <li>Spring</li>
+                <li>Summer</li>
+            </ul>
+        </div>
+
+        <div>
+            <h4>Cold Seasons</h4>
+            <ul>
+                <li>Fall</li>
+                <li>Winter</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+
+<script src="bootstrap.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
